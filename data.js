@@ -1,6 +1,6 @@
-// Automatikusan generálva: node scrape.mjs  (2026-11-27T22:11:13.284Z)
+// Automatikusan generálva: node scrape.mjs  (2026-12-02T13:22:16.500Z)
 window.HATVAN_DATA = {
- "updated": "2026-11-27T22:11:13.284Z",
+ "updated": "2026-12-02T13:22:16.500Z",
  "league": "MLSZ Leány Regionális HNP U-14 Észak-Keleti csoport",
  "leagueUrl": "https://adatbank.mlsz.hu/league/67/0/34381/11.html",
  "team": "FC HATVAN",
@@ -82,14 +82,14 @@ window.HATVAN_DATA = {
   {
    "pos": 6,
    "team": "NYÍREGYHÁZA SPARTACUS FC",
-   "m": 10,
-   "w": 4,
+   "m": 11,
+   "w": 5,
    "d": 2,
    "l": 4,
-   "gf": 26,
+   "gf": 29,
    "ga": 27,
-   "gd": -1,
-   "pts": 14
+   "gd": 2,
+   "pts": 17
   },
   {
    "pos": 7,
@@ -130,13 +130,13 @@ window.HATVAN_DATA = {
   {
    "pos": 10,
    "team": "MEZŐKÖVESD ZSÓRY FC KFT.",
-   "m": 9,
+   "m": 10,
    "w": 2,
    "d": 0,
-   "l": 7,
+   "l": 8,
    "gf": 10,
-   "ga": 65,
-   "gd": -55,
+   "ga": 68,
+   "gd": -58,
    "pts": 6
   },
   {
